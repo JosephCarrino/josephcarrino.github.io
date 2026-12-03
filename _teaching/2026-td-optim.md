@@ -31,4 +31,6 @@ Practical sessions for M1 students of ENS Lyon, for the Optimization course
   Solved exercises here.
 </a>
 - Lesson 8: Simplex method. <a href="https://raw.githubusercontent.com/josephcarrino/josephcarrino.github.io/master/files/TD_optim_26/TD8.pdf" download> TD here. </a>
+- Lesson 9: Two-phase simplex. <a href="https://raw.githubusercontent.com/josephcarrino/josephcarrino.github.io/master/files/TD_optim_26/TD9.pdf" download> TD here. </a>
+- Lesson 9: Duality. <a href="https://raw.githubusercontent.com/josephcarrino/josephcarrino.github.io/master/files/TD_optim_26/TD10.pdf" download> TD here. </a>
 - Lesson n: ...
