@@ -18,6 +18,11 @@ Education
 Work experience
 ======
 
+* Winter 2026: **Visiting PhD Student**
+  * **MaLGa, University of Genova**, Italy
+  * Duties included: Inexact proximal methods for image reconstruction;
+  * Hosts: Luca Calatroni, Silvia Villa
+
 * Spring 2025: **Research Intern**
   * **ENS Lyon**, France
   * Duties included: Newton and Quasi-Newton methods in mixed precision for Machine Learning and scientific computing;
